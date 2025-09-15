@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Welcome to Web Development Course On Coder Army Platform!</h1>
+    <hr>
+    <a href="./internet.html">Day 1 of Web Development</a> | <a href="./day1.html"> HTML Day 1</a> | <a href="./day2.html"> HTML Day 2</a> | <a href="./day3.html"> HTML Day 3</a> | <a href="./day4.html"> HTML Day 4</a> | <a href="./day5.html"> HTML Day 5</a> | <a href="./register.html">Register</a>
+    <hr>
+
+   
+    <h2>HTML Lists and Tables</h2>
+
+    1. <strong>Types of HTML Lists</strong>
+    <br><br>
+
+    <b>Unordered List (&lt;ul&gt;):</b>
+    <br>
+    What it is: Shows items as bullet points.
+    <br>
+    Example:
+    <pre>
+&lt;ul&gt;
+    &lt;li&gt;Apple&lt;/li&gt;
+    &lt;li&gt;Banana&lt;/li&gt;
+    &lt;li&gt;Orange&lt;/li&gt;
+&lt;/ul&gt;
+    </pre>
+    Output:
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+    </ul>
+
+    <b>Ordered List (&lt;ol&gt;):</b>
+    <br>
+    What it is: Shows items as numbers or letters.
+    <br>
+    Example:
+    <pre>
+&lt;ol&gt;
+    &lt;li&gt;First&lt;/li&gt;
+    &lt;li&gt;Second&lt;/li&gt;
+&lt;/ol&gt;
+    </pre>
+    Output:
+    <ol>
+        <li>First</li>
+        <li>Second</li>
+    </ol>
+
+    <b>Description List (&lt;dl&gt;):</b>
+    <br>
+    What it is: Used for terms and their descriptions.
+    <br>
+    Example:
+    <pre>
+&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;HyperText Markup Language&lt;/dd&gt;
+    &lt;dt&gt;CSS&lt;/dt&gt;
+    &lt;dd&gt;Cascading Style Sheets&lt;/dd&gt;
+&lt;/dl&gt;
+    </pre>
+    Output:
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
+
+
+    2. <strong>Nested Lists</strong>
+    <br><br>
+    What it is: A list inside another list.
+    <br>
+    Example:
+    <pre>
+&lt;ul&gt;
+    &lt;li&gt;Fruits
+        &lt;ul&gt;
+            &lt;li&gt;Apple&lt;/li&gt;
+            &lt;li&gt;Banana&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+    &lt;li&gt;Vegetables&lt;/li&gt;
+&lt;/ul&gt;
+    </pre>
+    Output:
+    <ul>
+        <li>Fruits
+            <ul>
+                <li>Apple</li>
+                <li>Banana</li>
+            </ul>
+        </li>
+        <li>Vegetables</li>
+    </ul>
+
+    3. <strong>How to Create a Table</strong>
+    <br><br>
+    Use <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code> tags.
+    <br>
+    Example:
+    <pre>
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;John&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+    </pre>
+    Output:
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>25</td>
+        </tr>
+    </table>
+
+    4. <strong>Colspan &amp; Rowspan</strong>
+    <br><br>
+    <b>Colspan</b>: Ek cell ko multiple columns tak stretch karne ke liye.<br>
+    <b>Rowspan</b>: Ek cell ko multiple rows tak stretch karne ke liye.<br>
+    Example:
+    <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+        &lt;th&gt;City&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Mary&lt;/td&gt;
+        &lt;td colspan="2"&gt;25, London&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td rowspan="2"&gt;Mike&lt;/td&gt;
+        &lt;td&gt;30&lt;/td&gt;
+        &lt;td&gt;Paris&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;32&lt;/td&gt;
+        &lt;td&gt;Berlin&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+    </pre>
+    Output:
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>Mary</td>
+            <td colspan="2">25, London</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Mike</td>
+            <td>30</td>
+            <td>Paris</td>
+        </tr>
+        <tr>
+            <td>32</td>
+            <td>Berlin</td>
+        </tr>
+    </table>
+
+
+
+
+</body>
+</html>

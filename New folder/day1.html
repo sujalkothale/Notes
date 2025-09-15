@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+     <h1>Welcome to Web Development Course On Coder Army Platform!</h1>
+    <hr>
+    <a href="./internet.html">Day 1 of Web Development</a> | <a href="./day1.html"> HTML Day 1</a> | <a href="./day2.html"> HTML Day 2</a> | <a href="./day3.html"> HTML Day 3</a> | <a href="./day4.html"> HTML Day 4</a> | <a href="./day5.html"> HTML Day 5</a> | <a href="./register.html">Register</a>
+    <hr>
+    
+    <H1>HTML(Hyper Text Markup Language)</H1>
+    <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure the content of a webpage.
+        <ul>
+            <li>HyperText: This refers to the ability to create links that connect web pages to one another, making the web a connected "web" of information.</li>
+            <li>Markup Language: This means you use "tags" to surround your content, giving that content meaning and structure. You are "marking up" a plain text document.</li>
+        </ul>
+    </p>
+    <p>First Website : <a href="https://info.cern.ch/hypertext/WWW/TheProject.html">https://info.cern.ch/hypertext/WWW/TheProject.html</a></p>
+
+    <h2>HTML Tags</h2>
+    <ol>
+        <li>The Heading Tags (&lt;h1&gt; to &lt;h6&gt;)
+            <p>What it is: Headings are tags used to define titles and subtitles on your page. They are crucial for creating a logical hierarchy and outline for your content.</p>
+            <pre>
+                &lt;h1&gt;Heading &lt;/h1>&gt;
+                &lt;h2&gt;Heading &lt;/h2>&gt;
+                &lt;h3&gt;Heading &lt;/h3>&gt;
+                &lt;h4&gt;Heading &lt;/h4>&gt;
+                &lt;h5&gt;Heading &lt;/h5>&gt;
+                &lt;h6&gt;Heading &lt;/h6>&gt;
+            </pre>
+            <p>The Purpose: To structure your document in a way that is understandable to both humans and machines (like search engines and screen readers). It is not just for making text big; it is for giving the text structural importance.</p>
+        </li>
+        <li>The Paragraph (&lt;p&gt;)
+            <p>What it is: The paragraph tag is the most common tag you'll use. It's for grouping sentences and blocks of text together. <br>
+            The Purpose: To define a distinct paragraph of text. Browsers automatically add a little bit of space before and after a &lt;p&gt;, separating it from other content. You should not use multiple line breaks; you should use multiple &lt;p&gt; tags.</p>
+
+            <pre>&lt;p&gt; This is the first paragraph. It contains several sentences about a topic. &lt;/p&gt;</pre>
+
+
+        </li>
+        <li>HTML Horizontal Rules:
+            <p>The `&lt;hr&gt;` tag defines a thematic break in an HTML page, and is most often displayed as a horizontal rule.
+
+               The `&lt;hr&gt;` element is used to separate content (or define a change) in an HTML page:</p>
+               <pre><p>This is the first topic.</p>
+                    &lt;hr /&gt;
+                    &lt;p&gt;This is a completely different topic.&lt;/p&gt;</pre>
+
+        </li> <br>
+        <li>The Line Break Tag: &lt;br&gt;
+            <p>This tag tells the browser, "Stop writing on this line and immediately start on the next one." It's like hitting the Enter key once in a poem or an address.</p>
+            <ul>
+                <li>Purpose: Creates a single line break.</li>
+                <li>Example:codeHtml</li> <br>
+                <li>
+                    <pre>
+                        &lt;p&gt;221B Baker Street &lt;br&gt;
+                           London, England &lt;/p&gt;
+                    </pre>
+                </li><br>
+            </ul>
+        </li>
+        <li>List Elements (&lt;ul&lt; , &lt;ol&gt; , &lt;li&gt;)
+            <p>What it is: These tags are used to create lists. This is a perfect example of nesting. <br>
+                The Tags:
+                <ul>
+                    <li>&lt;ul&gt;: An Unordered List. It creates a bulleted list.</li>
+                    <li>&lt;ol&gt;: An Ordered List. It creates a numbered list.</li>
+                    <li>&lt;li&gt;: A List Item. Each item in either type of list must be wrapped in an &lt;li&gt; tag.</li>
+                </ul>
+                The Purpose: To group related items together in a list format. <br>
+                Example (Nesting in action): The &lt;li&gt; elements are nested as children inside the &lt;ul&gt; parent.
+
+            <br>
+            <pre>
+                &lt;ul&gt;
+                  &lt;li&gt;Tea Bag&lt;/li&gt;
+                  &lt;li&gt;Water&lt;/li&gt;
+                  &lt;li&gt;Sugar&lt;/li&gt;
+                  &lt;li&gt;Milk&lt;/li&gt;
+                &lt;/ul&gt;
+
+
+                &lt;ol&gt;
+                  &lt;li&gt;First, boil the water in a kettle.&lt;/li&gt;
+                  &lt;li&gt;Add tea bag, sugar and milk into it&lt;/li&gt;
+                  &lt;li&gt;Keep boiling it for 5 minutes &lt;/li&gt;
+                  &lt;li&gt;Serve the tea by pouring it into cup&lt;/li&gt;
+                &lt;/ol&gt;
+            </pre>
+            </p>
+        </li>
+        <li>The Anchor Tag (&lt;a&gt;)
+            <p>What it is: The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another webpage, a file, or a location within the same page. <br>
+                The Tag: &lt;a&gt;  &lt;/a&gt; <br>
+                The Purpose: To make text (or an image) clickable, allowing users to navigate. It requires an attribute called href (hypertext reference) to specify the destination URL.
+                <br>
+                <pre>
+                  &lt;a href="https://www.coderarmy.in/"&gt;Vist Coder Army&lt;/a&gt;
+                </pre> 
+                <br>
+
+
+            </p>
+        </li>
+        <li> The Image Tag (&lt;img&gt;)
+            <p>What it is: The Image tag is a self-closing tag used to embed an image onto your page. <br>
+            The Tag: &lt;img&gt; <br>
+        The Purpose: To display a visual image. It requires two main attributes:
+    <ul>
+        <li>src (source): The path or URL to the image file. This is mandatory.</li>
+        <li>alt (alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li>
+    </ul> <br>
+    <pre>
+        &lt;img src="https://cdn.britannica.com/16/234216-050-C66F8665/beagle-hound-dog.jpg" height="300px" width="300px" alt="This is Dog Photo"&gt;
+    </pre> <br>
+    </p>
+        </li>
+        
+    </ol>
+
+
+
+    
+
+
+</body>
+</html>

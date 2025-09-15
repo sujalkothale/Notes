@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Welcome to Web Development Course On Coder Army Platform!</h1>
+    <hr>
+    <a href="./internet.html">Day 1 of Web Development</a> | <a href="./day1.html"> HTML Day 1</a> | <a href="./day2.html"> HTML Day 2</a> | <a href="./day3.html"> HTML Day 3</a> | <a href="./day4.html"> HTML Day 4</a> | <a href="./day5.html"> HTML Day 5</a> | <a href="./register.html">Register</a>
+    <hr>
+       <br><br>
+       <h2>Forms in HTML</h2>
+       <p>The fundamental truth is that a website isn't just a brochure for you to read. For the web to be useful, it needs a way to collect information from the user and send it back to the server. <br>
+          Without this, you couldn't log in, search for a video, buy a product, post a comment, or send a message. The web would be a read-only library.
+          How do we create a standardized, reliable system to:
+          <ol>
+            <li>Display interactive fields for a user to fill in (text boxes, checkboxes, dropdowns).</li>
+            <li>Package the user's data neatly.</li>
+            <li>Send that package to a specific destination on a server.</li>
+            <li>Tell the server how the data is being sent.</li>
+          </ol>
+          The logical solution to this entire problem is the HTML &lt;form&gt;.
+        </p>
+        <br>
+        <ol>
+            <li>Form
+                <p>
+                    The Problem: We have a field for the user to fill out, but we have no way for them to actually submit this information. We need a container for our fields and a "Go" button.
+                    <br> Structure :- <br> 
+                    <pre>
+                        &lt;form&gt;
+                            &lt;label for="firstName">First Name:&lt;/label&gt;
+                            &lt;input type="text" id="firstName"&gt;
+
+                            &lt;br&gt;<br> <!-- We'll use simple line breaks for spacing for now -->
+
+                            &lt;label for="lastName">Last Name:&lt;/label&gt;
+                            &lt;input type="text" id="lastName"&lt;
+
+                            &lt;br&gt;<br>
+
+                            &lt;input type="submit"&gt;
+                        &lt;/for&gt;>
+                    </pre>
+                </p>
+            </li>
+            <li>Input
+                <p>This is the most common form tag. It's a self-closing tag that creates an input field. Its behavior changes based on its type attribute.
+                    <br> Structure :-
+                    <pre>
+                        &lt;input type="text"&gt;
+                    </pre> <br>
+                </p>
+            </li>
+            <li>Label
+                <p>The Problem: We have a box, but the user has no idea what they are supposed to type into it. Is it for a name? An email? A search query? The box is meaningless without a description.
+                      <br>
+                    The Solution: We need to add a descriptive piece of text. The correct HTML tag for this is the &lt;label&gt;. It's a tag specifically designed to be the title for a form field.
+                       <br>
+                    Structure :-
+                    <pre>
+                        &lt;label&gt;First Name:&lt;/label&gt;
+                    </pre>
+                </p>
+
+            </li>
+            <li>id and for
+                <p>The Problem: How can we create a direct, unbreakable link between the label "First Name:" and its specific input box? We need this for two reasons:
+                    <ul>
+                        <li>Usability: It would be great if a user could click on the text of the label to activate the input box.</li>
+                        <li>Accessibility: Screen readers for visually impaired users need to know which label describes which input so they can announce it correctly.</li>
+                    </ul>
+                   The Solution: We need a unique naming system.
+                    <ul>
+                        <li>First, we give our input box a unique name that no other element on the page has. The attribute for a unique name is id. Let's give it an id of "firstName".</li>
+                        <li>Next, we tell the label which element it is for. The for attribute on the label must match the id of the input.</li>
+                         <br>
+                         <pre>
+                            &lt;label for="firstName"&gt;First Name:&lt;/label&gt;
+                            &lt;input type="text" id="firstName"&gt;
+                         </pre>
+                         <br>
+                    
+                    </ul>
+                </p>
+            </li>
+            <li>name
+                <p>The Problem: When the form is submitted, the browser needs to package the data to send to a server. How does it label the data? If a user types "Arjun" in the first box, how does the server know that "Arjun" is the firstName? The id attribute is only for use within the page; it is not sent to the server.
+                    <br>The Solution: We need another attribute whose sole purpose is to be the "data label" or the "key" for the submitted value. This is the name attribute.
+                    <br>
+                    <pre>
+                        &lt;form&gt;
+                            &lt;label for="firstName"&gt;First Name:&lt;/label&gt;
+                            &lt;input type="text" id="firstName" name="firstName"&gt;
+
+                            &lt;br>&lt;br&gt;
+
+                            &lt;label for="lastName"&gt;Last Name:&lt;/label&gt;
+                            &lt;input type="text" id="lastName" name="lastName"&gt;
+
+                            &lt;br>&lt;br&gt;
+
+                            &lt;input type="submit"&gt;
+                        &lt;/form&gt;
+                    </pre>
+                    <br>
+                </p>
+
+            </li>
+            <li>Radio Buttons
+                <p>
+                    The Problem: What if you want to ask a question where the user can only choose one option from a predefined list? For example, "What is your gender?" or "What is your T-shirt size (Small, Medium, Large)?" A text box is a bad solution—users could type anything ("Med", "M", "medium"), making the data inconsistent. <br>
+                    The Solution: We need an input type where selecting one option automatically de-selects all others. This is the radio button:&lt;input type="radio"&gt;.
+                    <br>
+                    <pre>
+                        <!-- We'll add this inside our existing <form> -->
+
+                       &lt;label&gt;T-Shirt Size:&lt;/label&gt;
+                       &lt;br&gt;
+
+                       <!-- All three are part of the "shirtSize" group -->
+                       &lt;input type="radio" id="sizeS" name="shirtSize" value="small"&gt;
+                       &lt;label for="sizeS"&gt;Small&lt;/label&gt;
+                       <br>
+
+                       &lt;input type="radio" id="sizeM" name="shirtSize" value="medium"&gt;
+                       &lt;label for="sizeM"&gt;Medium&lt;/label&gt;
+                       <br>
+
+                       &lt;input type="radio" id="sizeL" name="shirtSize" value="large"&gt;
+                       &lt;label for="sizeL"&gt;Large&lt;/label&gt;
+                       <br><br>
+                    </pre>
+                    <br>
+                    Let's break down the new attributes:
+                    <ul>
+                        <li>type="radio": Creates the circular radio button.</li>
+                        <li>name="shirtSize": This is the critical part. Because all three have the same name, the browser knows they are a single group and will only let you select one.</li>
+                        <li>id="sizeS": Each input still needs a unique id so its specific label can connect to it.</li>
+                        <li>value="small": This is the actual data that will be sent to the server if this option is selected. If the user clicks "Small", the form will send shirtSize=small. Without the value, the data would be meaningless.</li>
+                    </ul>
+                </p>
+            </li>
+            <li>Checkboxes
+                <p>The Problem: Now, what if you want to ask a question where the user can choose multiple options? For example, "Which toppings would you like on your pizza?" A radio button won't work, because you can only select one.
+                   Checkboxes that are part of the same question should also share the same name. This tells the server that all the selected values belong to the same category.
+                   <br>
+                   <pre>
+                    &lt;label&gt;Pizza Toppings:&lt;/label&gt;
+                       &lt;br&gt;
+                       
+                       &lt;input type="checkbox" id="toppingPep" name="toppings" value="pepperoni"&gt;
+                       &lt;label for="toppingPep"&gt;Pepperoni&lt;/label&gt;
+                    &lt;br&gt;
+
+                       &lt;input type="checkbox" id="toppingMush" name="toppings" value="mushrooms"&gt;
+                       &lt;label for="toppingMush"&gt;Mushrooms&lt;/label&gt;
+                       &lt;br&gt;
+
+                       &lt;input type="checkbox" id="toppingOni" name="toppings" value="onions"&gt;
+                       &lt;label for="toppingOni"&gt;Onions&lt;/label&gt;
+                       &lt;br>&lt;br&gt;
+                   </pre>
+                    <br>
+                </p>
+            </li>
+            <li>Text Area
+                <p>The Problem: Our &lt;input type="text"&gt; is great for single lines of text like a name, but it's terrible for longer input, like a user comment or a shipping address. The text just scrolls sideways and becomes unreadable.
+                    <br>The Solution: We need a dedicated element for multi-line text input. This is the &lt;textarea &gt; tag.
+                    <pre>
+                        &lt;label for="comments"&gt; Any special instructions?&lt;/label&gt;   
+                        &lt;br&gt;  
+                        &lt;textarea id="comments" name="comments" rows="4" cols="50"&gt;    &lt;/textarea&gt;    
+                        &lt;br&gt;   &lt;br&gt;  
+                    </pre>
+                </p>
+            </li>
+        </ol>
+
+
+
+</body>
+</html>
